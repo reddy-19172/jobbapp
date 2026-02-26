@@ -1,0 +1,55 @@
+.job-details-container {
+  padding: 30px;
+  color: #ffffff;
+}
+
+.job-card {
+  background-color: #272727;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.company-logo {
+  width: 60px;
+}
+
+.skills-list {
+  list-style-type: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.skills-list li {
+  margin-right: 20px;
+  text-align: center;
+}
+
+.life-at-company-img {
+  width: 100%;
+  margin-top: 15px;
+}
+
+.similar-jobs-list {
+  list-style-type: none;
+  padding: 0;
+  display: flex;
+  gap: 20px;
+}
+
+.similar-jobs-list li {
+  background-color: #272727;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.loader-container {
+  min-height: 60vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.failure-view {
+  text-align: center;
+}
